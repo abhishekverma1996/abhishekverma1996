@@ -151,7 +151,7 @@ flowchart LR
 
 <p align="left"> 
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=abhishekverma1996&theme=radical&column=5" alt="abhishekverma1996" />
+    <img src="https://trophy.ryglcloud.net/?username=abhishekverma1996&theme=radical&column=5" alt="abhishekverma1996" />
   </a> 
 </p>
 
