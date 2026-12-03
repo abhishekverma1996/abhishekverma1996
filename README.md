@@ -34,6 +34,15 @@
 
 ---
 
+## 🌟 Open Source
+
+* **Merged contributor — [career-ops](https://github.com/career-ops-hq/career-ops) (85K+★ AI job-search agent)**
+  * Built the Internshala (India) jobs-board provider — [`#8057`](https://github.com/career-ops-hq/career-ops/pull/8057)
+  * Fixed French gender-inclusive `title_filter` matching — [`#7433`](https://github.com/career-ops-hq/career-ops/issues/7433)
+* 🦈 GitHub **Pull Shark** achievement
+
+---
+
 ## ⚡ Quantified SRE & System Impact
 
 | Metric Domain | Scale & Optimization Metrics | Strategic Business & Operational Impact |
