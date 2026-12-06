@@ -94,15 +94,63 @@ flowchart LR
 
 ## 🛠️ Tech Stack & Market Demands Ecosystem
 
-| Category | Badges |
-|---|---|
-| ☁️ Cloud & Governance | `azure`, `linux`, cloud governance |
-| 🏗️ IaC & Configuration | `terraform`, `ansible` |
-| 📦 Orchestration & Containers | `kubernetes`, `helm`, `docker` |
-| 🔄 CI/CD & Automation | GitHub Actions, `jenkins` |
-| 🛡️ DevSecOps | SonarQube, Trivy, least privilege |
-| 📈 Observability / AIOps / MLOps | Prometheus, Grafana, AIOps, MLOps |
-| 💻 Scripting & Data | `python`, shell, `mysql` |
+<table>
+  <tr>
+    <td>☁️ Cloud & Governance</td>
+    <td>
+      <img src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+      <img src="https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" />
+      <img src="https://img.shields.io/badge/Cloud_Governance-Defensive-blue?style=for-the-badge&logo=securityscorecard&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td>🏗️ IaC & Configuration</td>
+    <td>
+      <img src="https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white" />
+      <img src="https://img.shields.io/badge/ansible-%23EE0000.svg?style=for-the-badge&logo=ansible&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td>📦 Orchestration & Containers</td>
+    <td>
+      <img src="https://img.shields.io/badge/kubernetes-%23326CE5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" />
+      <img src="https://img.shields.io/badge/helm-%230F1623.svg?style=for-the-badge&logo=helm&logoColor=white" />
+      <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td>🔄 CI/CD & Automation</td>
+    <td>
+      <img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white" />
+      <img src="https://img.shields.io/badge/jenkins-%23D24939.svg?style=for-the-badge&logo=jenkins&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td>🛡️ DevSecOps</td>
+    <td>
+      <img src="https://img.shields.io/badge/sonarqube-%23F3003F.svg?style=for-the-badge&logo=sonarqube&logoColor=white" />
+      <img src="https://img.shields.io/badge/Trivy_Security-Locked-success?style=for-the-badge&logo=aquasecurity&logoColor=white" />
+      <img src="https://img.shields.io/badge/Hardening-Least_Privilege-orange?style=for-the-badge&logo=linuxfoundation&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td>📈 Observability / AIOps / MLOps</td>
+    <td>
+      <img src="https://img.shields.io/badge/prometheus-%23E6522C.svg?style=for-the-badge&logo=prometheus&logoColor=white" />
+      <img src="https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white" />
+      <img src="https://img.shields.io/badge/AIOps-Automated_Ops-blueviolet?style=for-the-badge&logo=databricks&logoColor=white" />
+      <img src="https://img.shields.io/badge/MLOps-Model_Pipelines-darkgreen?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td>💻 Scripting & Data</td>
+    <td>
+      <img src="https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" />
+      <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
 ---
 
