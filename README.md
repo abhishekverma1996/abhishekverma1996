@@ -1,22 +1,18 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&text=Abhishek%20Verma&fontColor=3B82F6&textBg=false&section=header"/>
 </p>
-
 <h1 align="center">
   Devops Engineer & SRE Specialist 🏗️🚀
 </h1>
-
 <h3 align="center">
   Automating Cloud Infrastructure | Scaling Containerized Workloads | Enforcing DevSecOps
 </h3>
-
 <p align='center'> 
 <a href="https://linkedin.com/in/abhishek-verma495"><img height="35" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>&nbsp;&nbsp;
 <a href="https://github.com/abhishekverma1996"><img height="35" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></a>&nbsp;&nbsp;
 <a href="https://www.hackerrank.com/abhishekverma495"><img height="35" src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"></a>&nbsp;&nbsp;
 <a href="https://abhishekvermaportfolio.vercel.app/"><img height="35" src="https://img.shields.io/badge/Portfolio-Global-blue?style=for-the-badge&logo=google-cloud&logoColor=white"></a>
 </p>
-
 <p align="center"> 
   <a href="https://github.com/abhishekverma1996/">
     <img src="https://komarev.com/ghpvc/?username=abhishekverma1996&label=PROFILE%20VISITORS&color=blueviolet&style=flat-square" alt="abhishekverma1996" />
