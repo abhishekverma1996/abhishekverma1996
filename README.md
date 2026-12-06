@@ -146,13 +146,16 @@ flowchart LR
 
 ## ⚡ GitHub Analytics
 
-<p align="left">
-  <img src="https://github-stats-alpha.vercel.app/api/?username=abhishekverma1996&cc=222&tc=fff&ic=fff" alt="Abhishek's GitHub Stats" />
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=abhishekverma1996&theme=dark" alt="GitHub Streak" />
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github-stats-alpha.vercel.app/api/?username=abhishekverma1996&cc=222&tc=fff&ic=fff" alt="Abhishek's GitHub Stats" />
+    </td>
+    <td align="center">
+      <img src="https://streak-stats.demolab.com?user=abhishekverma1996&theme=dark" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
 
 <p align="left"> 
   <a href="https://github.com/ryo-ma/github-profile-trophy">
