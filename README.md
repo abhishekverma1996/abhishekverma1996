@@ -43,6 +43,15 @@
 
 ---
 
+## 🏛️ Featured Enterprise Repositories
+
+| | |
+|---|---|
+| 🏗️ [azure-secure-landing-zone](https://github.com/abhishekverma1996/azure-secure-landing-zone) — security-first Azure landing zone: governance/policy, hub-spoke networking with Azure Firewall, private workloads, observability, OIDC CI/CD | 🔄 [azure-devsecops-cicd-framework](https://github.com/abhishekverma1996/azure-devsecops-cicd-framework) — reusable DevSecOps pipeline stages: validate → security-scan → cost-estimation → gated-apply → drift-detection |
+| 🚀 [azure-cloud-migration-blueprint](https://github.com/abhishekverma1996/azure-cloud-migration-blueprint) — enterprise migration framework: decision matrix, wave planning, checklists, cutover & rollback runbooks | 📊 [azure-finops-unused-resource-cleaner](https://github.com/abhishekverma1996/azure-finops-unused-resource-cleaner) — FinOps cleaner with monthly cost attribution and governance policies |
+
+---
+
 ## ⚡ Quantified SRE & System Impact
 
 | Metric Domain | Scale & Optimization Metrics | Strategic Business & Operational Impact |
