@@ -15,7 +15,7 @@
 </p>
 <p align="center"> 
   <a href="https://github.com/abhishekverma1996/">
-    <img src="https://komarev.com/ghpvc/?username=abhishekverma1996&label=PROFILE%20VISITORS&color=blueviolet&style=flat-square" alt="abhishekverma1996" />
+    <img src="https://komarev.com/ghpvc/?username=abhishekverma1996&label=PROFILE%20VISITORS&color=blueviolet&style=for-the-badge" alt="abhishekverma1996" />
   </a> 
 </p>
 
